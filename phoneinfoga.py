@@ -74,7 +74,6 @@ try:
     import json
     import re
     import requests
-    import urllib3
     from bs4 import BeautifulSoup
     import html5lib
     import phonenumbers
